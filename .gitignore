@@ -1,0 +1,15 @@
+# Python & PyInstaller build artifacts
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+
+# User local runtime config
+config.json
+
+# Intermediate raw source assets (runtime uses nndx_frames.bin + wav)
+assets/nndx_sheet.png
+assets/nndx_sheet.webp
+assets/nndx.mp3
+assets/dead.mp3
